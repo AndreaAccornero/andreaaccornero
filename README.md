@@ -13,6 +13,8 @@ Markov chain](https://github.com/dclfbk/volleydatascience)
 
 
 👨‍💻 Experience
+
+* Data Engineer at Iconsulting (May 2025 - Today)
 * Data Science Trainee at Fondazione Bruno Kessler (Apr 2024 -  Feb 2025)
 * SW Engineer/Developer at RoleEver (Feb 2021 - Jun 2021)
 
